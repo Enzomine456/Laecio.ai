@@ -3,4 +3,4 @@ services:
     name: laecio-ai
     env: docker
     plan: free
-    repo: <YOUR_REPO_URL>
+    repo: https://github.com/Enzomine456/Laecio.ai.git
