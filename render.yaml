@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: laecio-ai
+    env: docker
+    plan: free
+    repo: <YOUR_REPO_URL>
